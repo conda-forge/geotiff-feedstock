@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 1.7.4
+  version: "1.7.5"
 
 package:
   name: geotiff
@@ -9,10 +9,10 @@ package:
 
 source:
   url: http://download.osgeo.org/geotiff/libgeotiff/libgeotiff-${{ version }}.tar.gz
-  sha256: c598d04fdf2ba25c4352844dafa81dde3f7fd968daa7ad131228cd91e9d3dc47
+  sha256: 8307854bb4fe49ae40889229e4648552385b027779d904a0bf9957ba562185ec
 
 build:
-  number: 7
+  number: 0
 
 requirements:
   build:
